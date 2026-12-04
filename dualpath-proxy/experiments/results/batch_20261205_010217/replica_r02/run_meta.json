@@ -1,0 +1,43 @@
+{
+  "error": null,
+  "input_sha256": "4e0463b0e138d4c45dd7ae500242a4a6c714fde249a6d22d68fafac890207af6",
+  "integrity_ok": true,
+  "mode": "replica",
+  "output_sha256": "4e0463b0e138d4c45dd7ae500242a4a6c714fde249a6d22d68fafac890207af6",
+  "rep": 2,
+  "sink_bytes": 262144,
+  "sink_connected_ns": 1426471617098537,
+  "sink_done_ns": 1426472640644936,
+  "source_done_ns": 1426471619511217,
+  "source_start_ns": 1426471619412999,
+  "trigger": {
+    "cut_reply": {
+      "cmd": "cut",
+      "link": "primary",
+      "ok": true,
+      "pending_moved": {
+        "fwd": 7,
+        "rev": 5
+      },
+      "ts_ns": 1426471720050635
+    },
+    "replay_reply": {
+      "cmd": "replay",
+      "link": "primary",
+      "ok": true,
+      "replayed": {
+        "fwd": {
+          "bytes": 166240,
+          "frames": 160
+        },
+        "rev": {
+          "bytes": 83,
+          "frames": 5
+        }
+      },
+      "ts_ns": 1426472521257226
+    },
+    "trigger_seq": 65536,
+    "trigger_ts_bench_ns": 1426471719662309
+  }
+}

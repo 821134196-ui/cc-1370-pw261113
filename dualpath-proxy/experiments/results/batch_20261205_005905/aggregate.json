@@ -1,0 +1,232 @@
+{
+  "modes": {
+    "replica": {
+      "e2e_transfer_ms": {
+        "max": 778.602,
+        "mean": 770.9458333333333,
+        "min": 760.714,
+        "n": 6,
+        "std": 7.614993983363767
+      },
+      "gap_span_cut_ms": {
+        "max": 30.031,
+        "mean": 17.463,
+        "min": 1.113,
+        "n": 6,
+        "std": 12.560168088047229
+      },
+      "integrity_pass": 6,
+      "invariant_pass": 6,
+      "max_delivery_gap_ms": {
+        "max": 33.174,
+        "mean": 28.419,
+        "min": 24.15,
+        "n": 6,
+        "std": 3.217104163685099
+      },
+      "receiver_done_from_cut_ms": {
+        "max": 678.294,
+        "mean": 669.1716666666666,
+        "min": 661.002,
+        "n": 6,
+        "std": 6.265258515549609
+      },
+      "receiver_dup_payload_bytes": {
+        "max": 262144.0,
+        "mean": 262144.0,
+        "min": 262144.0,
+        "n": 6,
+        "std": 0.0
+      },
+      "receiver_dup_segments": {
+        "max": 256.0,
+        "mean": 256.0,
+        "min": 256.0,
+        "n": 6,
+        "std": 0.0
+      },
+      "recovery_target_ms": {
+        "max": 35.046,
+        "mean": 33.43783333333334,
+        "min": 32.27,
+        "n": 6,
+        "std": 0.9744127291177312
+      },
+      "retx_segment_count": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 6,
+        "std": 0.0
+      },
+      "runs": 6,
+      "switch_delay_after_cut_ms": {
+        "max": null,
+        "mean": null,
+        "min": null,
+        "n": 0,
+        "std": null
+      },
+      "switch_unacked_segments": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 6,
+        "std": 0.0
+      },
+      "tx_replica_payload_bytes": {
+        "max": 262144.0,
+        "mean": 262144.0,
+        "min": 262144.0,
+        "n": 6,
+        "std": 0.0
+      },
+      "tx_retx_payload_bytes": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 6,
+        "std": 0.0
+      },
+      "tx_retx_switch_payload_bytes": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 6,
+        "std": 0.0
+      },
+      "tx_wire_backup_bytes": {
+        "max": 265984.0,
+        "mean": 265984.0,
+        "min": 265984.0,
+        "n": 6,
+        "std": 0.0
+      },
+      "tx_wire_primary_bytes": {
+        "max": 265984.0,
+        "mean": 265984.0,
+        "min": 265984.0,
+        "n": 6,
+        "std": 0.0
+      }
+    },
+    "timeout": {
+      "e2e_transfer_ms": {
+        "max": 1290.947,
+        "mean": 1268.7513333333334,
+        "min": 1227.348,
+        "n": 6,
+        "std": 24.677795085190777
+      },
+      "gap_span_cut_ms": {
+        "max": 162.281,
+        "mean": 149.46583333333334,
+        "min": 143.541,
+        "n": 6,
+        "std": 6.656178195230856
+      },
+      "integrity_pass": 6,
+      "invariant_pass": 6,
+      "max_delivery_gap_ms": {
+        "max": 162.281,
+        "mean": 149.46583333333334,
+        "min": 143.541,
+        "n": 6,
+        "std": 6.656178195230856
+      },
+      "receiver_done_from_cut_ms": {
+        "max": 1189.025,
+        "mean": 1168.2865,
+        "min": 1134.352,
+        "n": 6,
+        "std": 21.55724917284206
+      },
+      "receiver_dup_payload_bytes": {
+        "max": 12288.0,
+        "mean": 12288.0,
+        "min": 12288.0,
+        "n": 6,
+        "std": 0.0
+      },
+      "receiver_dup_segments": {
+        "max": 12.0,
+        "mean": 12.0,
+        "min": 12.0,
+        "n": 6,
+        "std": 0.0
+      },
+      "recovery_target_ms": {
+        "max": 153.977,
+        "mean": 144.22866666666667,
+        "min": 140.297,
+        "n": 6,
+        "std": 5.094219534596705
+      },
+      "retx_segment_count": {
+        "max": 12.0,
+        "mean": 12.0,
+        "min": 12.0,
+        "n": 6,
+        "std": 0.0
+      },
+      "runs": 6,
+      "switch_delay_after_cut_ms": {
+        "max": 115.5,
+        "mean": 104.053,
+        "min": 99.393,
+        "n": 6,
+        "std": 6.044829029840297
+      },
+      "switch_unacked_segments": {
+        "max": 12.0,
+        "mean": 12.0,
+        "min": 12.0,
+        "n": 6,
+        "std": 0.0
+      },
+      "tx_replica_payload_bytes": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "n": 6,
+        "std": 0.0
+      },
+      "tx_retx_payload_bytes": {
+        "max": 12288.0,
+        "mean": 12288.0,
+        "min": 12288.0,
+        "n": 6,
+        "std": 0.0
+      },
+      "tx_retx_switch_payload_bytes": {
+        "max": 12288.0,
+        "mean": 12288.0,
+        "min": 12288.0,
+        "n": 6,
+        "std": 0.0
+      },
+      "tx_wire_backup_bytes": {
+        "max": 208839.0,
+        "mean": 207453.66666666666,
+        "min": 203644.0,
+        "n": 6,
+        "std": 2244.496528548589
+      },
+      "tx_wire_primary_bytes": {
+        "max": 74808.0,
+        "mean": 70998.33333333333,
+        "min": 69613.0,
+        "n": 6,
+        "std": 2244.496528548589
+      }
+    }
+  },
+  "scenario": {
+    "fault_at": 65536,
+    "mss": 1024,
+    "outage_ms": 450.0,
+    "rto_ms": 120.0,
+    "size": 262144,
+    "window": 12
+  }
+}

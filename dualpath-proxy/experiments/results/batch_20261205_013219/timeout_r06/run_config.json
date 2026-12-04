@@ -1,0 +1,40 @@
+{
+  "ctrl_tcp": 48030,
+  "fault_at": 65536,
+  "host": "127.0.0.1",
+  "links": {
+    "backup": {
+      "delay_ms": 30.0,
+      "jitter_ms": 5.0,
+      "name": "backup",
+      "ports": {
+        "emu_fwd": 48021,
+        "emu_rev": 48023,
+        "proxy_udp": 48020,
+        "rcv_udp": 48022
+      },
+      "seed": 202
+    },
+    "primary": {
+      "delay_ms": 8.0,
+      "jitter_ms": 2.0,
+      "name": "primary",
+      "ports": {
+        "emu_fwd": 48011,
+        "emu_rev": 48013,
+        "proxy_udp": 48010,
+        "rcv_udp": 48012
+      },
+      "seed": 101
+    }
+  },
+  "mode": "timeout",
+  "mss": 1024,
+  "outage_ms": 450.0,
+  "proxy_tcp": 48000,
+  "recv_tcp": 48001,
+  "rto_ms": 120.0,
+  "seed": 20308719,
+  "size": 262144,
+  "window": 12
+}

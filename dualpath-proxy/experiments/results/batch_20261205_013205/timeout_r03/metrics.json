@@ -1,0 +1,73 @@
+{
+  "e2e_transfer_ms": 1341.218,
+  "emu_cut_hold_frames": {
+    "fwd": 7,
+    "rev": 5
+  },
+  "emu_fwd_data_relays": 268,
+  "emu_replay": {
+    "fwd": {
+      "bytes": 7273,
+      "frames": 7
+    },
+    "rev": {
+      "bytes": 115,
+      "frames": 5
+    }
+  },
+  "error": null,
+  "fault_at": 65536,
+  "frame_accounting_ok": true,
+  "gap_span_cut_ms": 228.296,
+  "input_sha256": "9c71e8821f7c60bd316653ac6f0ca4d4fdba63f9e9ed8ca108a3e9f2cc35123f",
+  "integrity_ok": true,
+  "invariant_ok": true,
+  "max_delivery_gap_ms": 228.296,
+  "mode": "timeout",
+  "mss": 1024,
+  "outage_ms": 800.0,
+  "primary_relay_after_replay_bytes": 7517,
+  "primary_relay_after_replay_frames": 19,
+  "receiver_done_from_cut_ms": 1240.316,
+  "receiver_dup_payload_bytes": 12288,
+  "receiver_dup_segments": 12,
+  "recovery_target_ms": 223.326,
+  "recv_rx_data_frames": 268,
+  "rep": 3,
+  "replica_segment_count": 0,
+  "retx_segment_count": 12,
+  "retx_violations": [],
+  "rto_ms": 200.0,
+  "run_dir": "/workspace/dualpath-proxy/experiments/results/batch_20261205_013205/timeout_r03",
+  "seed": 20284962,
+  "sink_bytes": 262144,
+  "size": 262144,
+  "switch_delay_after_cut_ms": 184.167,
+  "switch_unacked_segments": 12,
+  "switch_unacked_seqs": [
+    54272,
+    56320,
+    57344,
+    58368,
+    60416,
+    61440,
+    62464,
+    63488,
+    64512,
+    65536,
+    66560,
+    67584
+  ],
+  "t_cut_ns": 1428254631462889,
+  "t_replay_ns": 1428255432567188,
+  "tx_data_frames": 268,
+  "tx_new_bytes": 262144,
+  "tx_replica_payload_bytes": 0,
+  "tx_retx_payload_bytes": 12288,
+  "tx_retx_switch_payload_bytes": 12288,
+  "tx_retx_timeout_payload_bytes": 0,
+  "tx_wire_backup_bytes": 208839,
+  "tx_wire_primary_bytes": 69613,
+  "udp_frame_gap": 0,
+  "window": 12
+}

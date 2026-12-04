@@ -1,0 +1,68 @@
+{
+  "e2e_transfer_ms": 1290.614,
+  "emu_cut_hold_frames": {
+    "fwd": 10,
+    "rev": 0
+  },
+  "emu_replay": {
+    "fwd": {
+      "bytes": 12468,
+      "frames": 12
+    },
+    "rev": {
+      "bytes": 0,
+      "frames": 0
+    }
+  },
+  "error": null,
+  "fault_at": 65536,
+  "gap_span_cut_ms": 162.281,
+  "input_sha256": "ed7d643ab6c6fc32ff1f930f49dce5525359ff428001554884df05a4a40af024",
+  "integrity_ok": true,
+  "invariant_ok": true,
+  "max_delivery_gap_ms": 162.281,
+  "mode": "timeout",
+  "mss": 1024,
+  "outage_ms": 450.0,
+  "primary_relay_after_replay_bytes": 12648,
+  "primary_relay_after_replay_frames": 24,
+  "receiver_done_from_cut_ms": 1187.431,
+  "receiver_dup_payload_bytes": 12288,
+  "receiver_dup_segments": 12,
+  "recovery_target_ms": 153.977,
+  "rep": 2,
+  "replica_segment_count": 0,
+  "retx_segment_count": 12,
+  "retx_violations": [],
+  "rto_ms": 120.0,
+  "run_dir": "experiments/results/batch_20261205_005905/timeout_r02",
+  "seed": 20277043,
+  "sink_bytes": 262144,
+  "size": 262144,
+  "switch_delay_after_cut_ms": 115.5,
+  "switch_unacked_segments": 12,
+  "switch_unacked_seqs": [
+    61440,
+    62464,
+    63488,
+    64512,
+    65536,
+    66560,
+    67584,
+    68608,
+    69632,
+    70656,
+    71680,
+    72704
+  ],
+  "t_cut_ns": 1426272296258626,
+  "t_replay_ns": 1426272747227443,
+  "tx_new_bytes": 262144,
+  "tx_replica_payload_bytes": 0,
+  "tx_retx_payload_bytes": 12288,
+  "tx_retx_switch_payload_bytes": 12288,
+  "tx_retx_timeout_payload_bytes": 0,
+  "tx_wire_backup_bytes": 203644,
+  "tx_wire_primary_bytes": 74808,
+  "window": 12
+}
